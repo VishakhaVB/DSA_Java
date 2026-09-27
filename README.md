@@ -1,4 +1,4 @@
-# 🧠 DSA_Java
+# 💻 DSA_Java
 
 A collection of **LeetCode problems solved in Java** to strengthen DSA and problem-solving skills. 🚀
 
