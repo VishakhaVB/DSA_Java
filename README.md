@@ -27,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
