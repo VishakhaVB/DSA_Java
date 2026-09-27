@@ -1,5 +1,10 @@
-# DSA_Java
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# 🧠 DSA_Java
+
+A collection of **LeetCode problems solved in Java** to strengthen DSA and problem-solving skills. 🚀
+
+📌 **Focus:** Data Structures • Algorithms • Problem Solving • Interview Preparation
+
+📈 Solving consistently and improving one problem at a time.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
