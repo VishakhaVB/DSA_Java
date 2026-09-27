@@ -16,6 +16,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishakhaVB/DSA_Java/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/VishakhaVB/DSA_Java/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
