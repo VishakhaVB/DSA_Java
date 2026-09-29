@@ -38,13 +38,23 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Matrix
+|  |
+| ------- |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 <!---LeetCode Topics End-->
