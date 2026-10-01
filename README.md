@@ -12,6 +12,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishakhaVB/DSA_Java/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/VishakhaVB/DSA_Java/tree/master/0021-merge-two-sorted-lists) |
 ## Math
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/VishakhaVB/DSA_Java/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/VishakhaVB/DSA_Java/tree/master/0021-merge-two-sorted-lists) |
 ## String
 |  |
 | ------- |
