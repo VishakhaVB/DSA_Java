@@ -73,4 +73,12 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0022-generate-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
