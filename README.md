@@ -30,6 +30,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/VishakhaVB/DSA_Java/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0022-generate-parentheses) |
@@ -76,6 +77,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/VishakhaVB/DSA_Java/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0032-longest-valid-parentheses) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
@@ -101,6 +103,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/VishakhaVB/DSA_Java/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
 ## Binary Indexed Tree
 |  |
@@ -152,4 +155,8 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/VishakhaVB/DSA_Java/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
