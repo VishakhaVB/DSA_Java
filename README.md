@@ -59,6 +59,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -90,4 +92,20 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+## Segment Tree
+|  |
+| ------- |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 <!---LeetCode Topics End-->
