@@ -19,6 +19,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0002-add-two-numbers](https://github.com/VishakhaVB/DSA_Java/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/VishakhaVB/DSA_Java/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Recursion
@@ -59,6 +60,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -74,6 +76,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0022-generate-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0032-longest-valid-parentheses) |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Matrix
 |  |
@@ -115,6 +118,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Prefix Sum
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
@@ -130,4 +134,16 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
+## Minimax
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
+## Game Theory
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
