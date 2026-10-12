@@ -83,6 +83,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VishakhaVB/DSA_Java/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
@@ -92,6 +93,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Two Pointers
 |  |
 | ------- |
@@ -189,6 +192,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/VishakhaVB/DSA_Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VishakhaVB/DSA_Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Breadth-First Search
 |  |
 | ------- |
