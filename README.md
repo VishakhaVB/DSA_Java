@@ -84,6 +84,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VishakhaVB/DSA_Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
@@ -181,6 +182,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Manacher
 |  |
 | ------- |
@@ -193,6 +195,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VishakhaVB/DSA_Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Breadth-First Search
 |  |
 | ------- |
