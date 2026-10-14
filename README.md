@@ -21,6 +21,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/VishakhaVB/DSA_Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Recursion
 |  |
@@ -195,6 +196,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VishakhaVB/DSA_Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/VishakhaVB/DSA_Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Breadth-First Search
 |  |
