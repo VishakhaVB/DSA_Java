@@ -85,6 +85,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VishakhaVB/DSA_Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishakhaVB/DSA_Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -96,6 +97,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0001-two-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishakhaVB/DSA_Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -133,11 +135,13 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishakhaVB/DSA_Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 ## Segment Tree
 |  |
 | ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishakhaVB/DSA_Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 ## Merge Sort
