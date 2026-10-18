@@ -21,6 +21,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0013-roman-to-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/0013-roman-to-integer) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/VishakhaVB/DSA_Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Recursion
@@ -81,6 +82,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VishakhaVB/DSA_Java/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -110,6 +112,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0032-longest-valid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/VishakhaVB/DSA_Java/tree/master/0678-valid-parenthesis-string) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Matrix
 |  |
@@ -124,6 +127,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
 ## Bit Manipulation
@@ -217,4 +221,32 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
+## Tree
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Union-Find
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Memoization
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Combinatorics
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Binary Tree
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Fermat's Little Theorem
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 <!---LeetCode Topics End-->
