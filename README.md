@@ -23,6 +23,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VishakhaVB/DSA_Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/VishakhaVB/DSA_Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Recursion
 |  |
@@ -92,6 +93,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
@@ -171,6 +173,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VishakhaVB/DSA_Java/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Number Theory
 |  |
@@ -202,6 +205,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 ## Manacher
 |  |
 | ------- |
