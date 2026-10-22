@@ -96,6 +96,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
