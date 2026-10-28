@@ -100,6 +100,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
@@ -125,12 +126,14 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Backtracking
 |  |
 | ------- |
@@ -149,6 +152,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0191-number-of-1-bits](https://github.com/VishakhaVB/DSA_Java/tree/master/0191-number-of-1-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishakhaVB/DSA_Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
 |  |
 | ------- |
