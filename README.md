@@ -95,6 +95,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1929-concatenation-of-array](https://github.com/VishakhaVB/DSA_Java/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VishakhaVB/DSA_Java/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -176,6 +177,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VishakhaVB/DSA_Java/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/VishakhaVB/DSA_Java/tree/master/0027-remove-element) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -217,6 +219,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Binary Search
 |  |
 | ------- |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VishakhaVB/DSA_Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
@@ -237,6 +240,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VishakhaVB/DSA_Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/VishakhaVB/DSA_Java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
