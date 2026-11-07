@@ -97,6 +97,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1882-process-tasks-using-servers](https://github.com/VishakhaVB/DSA_Java/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/VishakhaVB/DSA_Java/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VishakhaVB/DSA_Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -272,6 +273,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1882-process-tasks-using-servers](https://github.com/VishakhaVB/DSA_Java/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishakhaVB/DSA_Java/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/VishakhaVB/DSA_Java/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VishakhaVB/DSA_Java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
