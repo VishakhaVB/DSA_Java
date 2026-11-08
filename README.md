@@ -95,6 +95,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0937-reorder-data-in-log-files](https://github.com/VishakhaVB/DSA_Java/tree/master/0937-reorder-data-in-log-files) |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VishakhaVB/DSA_Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1882-process-tasks-using-servers](https://github.com/VishakhaVB/DSA_Java/tree/master/1882-process-tasks-using-servers) |
@@ -150,6 +151,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishakhaVB/DSA_Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/VishakhaVB/DSA_Java/tree/master/3665-twisted-mirror-path-count) |
@@ -269,6 +271,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
@@ -286,6 +289,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
@@ -316,6 +320,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishakhaVB/DSA_Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
@@ -331,4 +336,8 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [2747-count-zero-request-servers](https://github.com/VishakhaVB/DSA_Java/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/VishakhaVB/DSA_Java/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+## Counting
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
