@@ -29,6 +29,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/VishakhaVB/DSA_Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/VishakhaVB/DSA_Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
+| [3966-count-good-integers-in-a-range](https://github.com/VishakhaVB/DSA_Java/tree/master/3966-count-good-integers-in-a-range) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Recursion
 |  |
@@ -153,6 +154,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3665-twisted-mirror-path-count](https://github.com/VishakhaVB/DSA_Java/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3966-count-good-integers-in-a-range](https://github.com/VishakhaVB/DSA_Java/tree/master/3966-count-good-integers-in-a-range) |
 ## Matrix
 |  |
 | ------- |
