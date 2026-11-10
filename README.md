@@ -275,6 +275,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [0301-remove-invalid-parentheses](https://github.com/VishakhaVB/DSA_Java/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/VishakhaVB/DSA_Java/tree/master/2493-divide-nodes-into-the-maximum-number-of-groups) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
@@ -295,6 +296,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/VishakhaVB/DSA_Java/tree/master/2493-divide-nodes-into-the-maximum-number-of-groups) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
@@ -326,11 +328,13 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VishakhaVB/DSA_Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/VishakhaVB/DSA_Java/tree/master/1267-count-servers-that-communicate) |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/VishakhaVB/DSA_Java/tree/master/2493-divide-nodes-into-the-maximum-number-of-groups) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishakhaVB/DSA_Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
 |  |
 | ------- |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/VishakhaVB/DSA_Java/tree/master/2493-divide-nodes-into-the-maximum-number-of-groups) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VishakhaVB/DSA_Java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
