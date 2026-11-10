@@ -124,6 +124,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/VishakhaVB/DSA_Java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3965-finish-time-of-tasks-i](https://github.com/VishakhaVB/DSA_Java/tree/master/3965-finish-time-of-tasks-i) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -219,6 +220,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/1140-stone-game-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/VishakhaVB/DSA_Java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
