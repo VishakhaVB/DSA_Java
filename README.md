@@ -124,6 +124,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/VishakhaVB/DSA_Java/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/VishakhaVB/DSA_Java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3965-finish-time-of-tasks-i](https://github.com/VishakhaVB/DSA_Java/tree/master/3965-finish-time-of-tasks-i) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/VishakhaVB/DSA_Java/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/VishakhaVB/DSA_Java/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/VishakhaVB/DSA_Java/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
@@ -154,6 +155,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [3665-twisted-mirror-path-count](https://github.com/VishakhaVB/DSA_Java/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/VishakhaVB/DSA_Java/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VishakhaVB/DSA_Java/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3965-finish-time-of-tasks-i](https://github.com/VishakhaVB/DSA_Java/tree/master/3965-finish-time-of-tasks-i) |
 | [3966-count-good-integers-in-a-range](https://github.com/VishakhaVB/DSA_Java/tree/master/3966-count-good-integers-in-a-range) |
 ## Matrix
 |  |
@@ -298,6 +300,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishakhaVB/DSA_Java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishakhaVB/DSA_Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/VishakhaVB/DSA_Java/tree/master/3965-finish-time-of-tasks-i) |
 ## Union-Find
 |  |
 | ------- |
@@ -341,6 +344,7 @@ A collection of **LeetCode problems solved in Java** to strengthen DSA and probl
 | [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/VishakhaVB/DSA_Java/tree/master/2493-divide-nodes-into-the-maximum-number-of-groups) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VishakhaVB/DSA_Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishakhaVB/DSA_Java/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/VishakhaVB/DSA_Java/tree/master/3965-finish-time-of-tasks-i) |
 ## Graph Theory
 |  |
 | ------- |
